@@ -76,6 +76,12 @@ node --test tests/*.test.js tests/*.test.mjs
 - [线上版本与待验边界](docs/LIVE_BASELINE.zh-CN.md)：判断现在运行什么的首要入口。
 - [整包部署与回滚](docs/DEPLOY_RELEASE.zh-CN.md)：当前发布方式。
 - [Agent](docs/AGENT.zh-CN.md)、[检索](docs/RETRIEVAL.zh-CN.md)：核心实现和开关。
+- [知识库扩充 2026-10-20](docs/KNOWLEDGE_EXPANSION_20261020.zh-CN.md)：待审核增量、来源和发布步骤。
+- [新生入学知识库 2026-10-21](docs/KNOWLEDGE_FRESHMAN_20261021.zh-CN.md)：2026 新生须知、砚湖易办与新生专题。
+- [知识库与 RAG 审计 2026-10-21](docs/KNOWLEDGE_RAG_AUDIT_20261021.zh-CN.md)：当前指标、问题和优化优先级。
+- [知识库冲突清单 2026-10-21](docs/KNOWLEDGE_CONFLICTS_20261021.zh-CN.md)：食堂/公寓/图书馆等口径差异。
+- [历史原件：选课通知与成绩复核](docs/research/originals-20261021/README.md)：正式验收缺件的正文与 PDF。
+- [Codex 交接：RAG 优化](docs/HANDOFF_RAG_OPTIMIZATION_20261021.zh-CN.md)：代码/向量/发布范围与验收。
 - [产品范围](docs/PRODUCT.md)、[架构与决策](docs/ARCHITECTURE.md)、[ADR](docs/adr/README.md)：范围、历史决策和待决事项。
 - [工程规则](AGENTS.md)、[QA 与协作](OPS.md)：权限边界和独立验证要求。
 - [历史迁移交付](docs/RUNTIME_MIGRATION.zh-CN.md)、[历史提交版记录](docs/SUBMISSION_STATUS.zh-CN.md)：保留当时证据，不作为当前部署清单。
